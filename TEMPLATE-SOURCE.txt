@@ -1,0 +1,11 @@
+Template and Design Reference Note:
+
+This personal portfolio was developed using HTML and CSS. The layout and visual inspiration came from the Edulab website template reference and the sample portfolio website provided for the activity.
+
+Reference websites:
+https://rojaph123.github.io/web_portfolio/
+https://preview.themewagon.com/eduleb/
+
+The website was customized with original personal information, content, project screenshots, and a purple-and-pink professional design. The reference websites were used for design inspiration and not presented as my original work.
+
+Note: The HTML and CSS code was written from scratch. No template files were copied or modified.
